@@ -1,0 +1,23 @@
+{
+  "name": "echecktgames-trivia",
+  "version": "1.0.0",
+  "description": "Multiplayer team trivia web app deployable to Azure Container Apps",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "test:sim": "node tests/simulate25.mjs"
+  },
+  "dependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "redis": "^4.7.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

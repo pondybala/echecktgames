@@ -1,0 +1,795 @@
+[
+  {
+    "id": "math-001",
+    "subject": "math",
+    "topic": "number_system",
+    "grade_tier": 8,
+    "standard_ref": "6.NS.B.4",
+    "type": "numeric",
+    "question": "How many trailing zeroes does 100! = 1 × 2 × 3 × ⋯ × 100 end with?",
+    "choices": null,
+    "answer": "24",
+    "accepted_answers": [
+      "24"
+    ],
+    "explanation": "Trailing zeroes come from factors of 10 = 2 × 5; 100! has extra 2s to spare, so count 5s: 100/5 + 100/25 = 20 + 4 = 24. Adults forget only the 5s limit the count, not the 2s.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-002",
+    "subject": "math",
+    "topic": "number_system",
+    "grade_tier": 8,
+    "standard_ref": "8.NS.A.1",
+    "type": "short_answer",
+    "question": "Write the repeating decimal 0.727272… as a fraction in lowest terms.",
+    "choices": null,
+    "answer": "8/11",
+    "accepted_answers": [
+      "8/11",
+      "8 / 11",
+      "8÷11"
+    ],
+    "explanation": "0.727272… = 72/99, which reduces by 9 to 8/11. Adults forget the repeating block sits over as many 9s as it has digits.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-003",
+    "subject": "math",
+    "topic": "number_system",
+    "grade_tier": 7,
+    "standard_ref": "6.NS.B.4",
+    "type": "numeric",
+    "question": "Two positive integers have GCD 6 and LCM 126. One of the integers is 18. What is the other?",
+    "choices": null,
+    "answer": "42",
+    "accepted_answers": [
+      "42"
+    ],
+    "explanation": "GCD × LCM = product of the two numbers: 6 × 126 = 756, and 756 ÷ 18 = 42. Adults forget the product identity and try to hunt for factors blindly.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-004",
+    "subject": "math",
+    "topic": "exponents_scientific_notation",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.A.1",
+    "type": "multiple_choice",
+    "question": "What is the units (ones) digit of 7^2025?",
+    "choices": [
+      "7",
+      "9",
+      "3",
+      "1"
+    ],
+    "answer": "7",
+    "accepted_answers": [
+      "7"
+    ],
+    "explanation": "Units digits of powers of 7 cycle 7, 9, 3, 1 with period 4, and 2025 mod 4 = 1, so the digit is 7. Adults forget you only need the cycle — never the giant power.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-005",
+    "subject": "math",
+    "topic": "exponents_scientific_notation",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.A.1",
+    "type": "multiple_choice",
+    "question": "Which is largest: 2^300, 3^200, or 5^100?",
+    "choices": [
+      "2^300",
+      "3^200",
+      "5^100",
+      "They are all equal"
+    ],
+    "answer": "3^200",
+    "accepted_answers": [
+      "3^200"
+    ],
+    "explanation": "Rewrite all with exponent 100: 2^300 = 8^100, 3^200 = 9^100, 5^100 — so 9^100 = 3^200 wins. Adults forget matching the exponents turns a monster comparison into 8 vs 9 vs 5.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-006",
+    "subject": "math",
+    "topic": "exponents_scientific_notation",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.A.4",
+    "type": "numeric",
+    "question": "(4 × 10^12) × (2.5 × 10^-5) = 1 × 10^n. What is n?",
+    "choices": null,
+    "answer": "8",
+    "accepted_answers": [
+      "8",
+      "n = 8"
+    ],
+    "explanation": "4 × 2.5 = 10 and 10^12 × 10^-5 = 10^7, so the product is 10 × 10^7 = 10^8. Adults forget that multiplying the mantissas can bump the power of ten up by one.",
+    "difficulty_for_adults": 2
+  },
+  {
+    "id": "math-007",
+    "subject": "math",
+    "topic": "linear_equations",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.C.7",
+    "type": "numeric",
+    "question": "Three consecutive even integers add up to 42. What is the product of the smallest and largest of them?",
+    "choices": null,
+    "answer": "192",
+    "accepted_answers": [
+      "192"
+    ],
+    "explanation": "Call them x, x + 2, x + 4: 3x + 6 = 42 gives x = 12, so the numbers are 12, 14, 16 and 12 × 16 = 192. Adults forget to define one variable instead of three.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-008",
+    "subject": "math",
+    "topic": "linear_equations",
+    "grade_tier": 7,
+    "standard_ref": "7.EE.B.4a",
+    "type": "numeric",
+    "question": "A number is doubled and then 5 is added. The result is 9 less than 3 times the number. What is the number?",
+    "choices": null,
+    "answer": "14",
+    "accepted_answers": [
+      "14"
+    ],
+    "explanation": "2x + 5 = 3x − 9, so x = 14 (check: 33 = 42 − 9). Adults forget that '9 less than 3 times' puts the −9 on the 3x side.",
+    "difficulty_for_adults": 2
+  },
+  {
+    "id": "math-009",
+    "subject": "math",
+    "topic": "systems_of_equations",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.C.8c",
+    "type": "numeric",
+    "question": "A farm counts 35 heads and 94 legs on its chickens and rabbits. How many rabbits are there?",
+    "choices": null,
+    "answer": "12",
+    "accepted_answers": [
+      "12",
+      "12 rabbits"
+    ],
+    "explanation": "Give every animal 2 legs: 35 × 2 = 70, leaving 94 − 70 = 24 extra legs = 2 per rabbit, so 12 rabbits (and 23 chickens). Adults forget the 'two legs each' trick and drown in substitution.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-010",
+    "subject": "math",
+    "topic": "systems_of_equations",
+    "grade_tier": 8,
+    "standard_ref": "8.EE.C.8b",
+    "type": "numeric",
+    "question": "Two numbers have a sum of 16 and a difference of 2. What is their product?",
+    "choices": null,
+    "answer": "63",
+    "accepted_answers": [
+      "63"
+    ],
+    "explanation": "The shortcut gives (16 + 2)/2 = 9 and (16 − 2)/2 = 7, so the product is 9 × 7 = 63. Adults forget the sum/difference formulas, or solve it and forget the question asked for the product.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-011",
+    "subject": "math",
+    "topic": "functions_slope",
+    "grade_tier": 8,
+    "standard_ref": "8.F.A.1",
+    "type": "numeric",
+    "question": "If f(x) = 2x + 3, what is f(f(f(1)))?",
+    "choices": null,
+    "answer": "29",
+    "accepted_answers": [
+      "29"
+    ],
+    "explanation": "f(1) = 5, f(5) = 13, f(13) = 29. Adults forget each output feeds back in as the next input — the classic place people multiply instead of iterating.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-012",
+    "subject": "math",
+    "topic": "functions_slope",
+    "grade_tier": 8,
+    "standard_ref": "8.F.B.4",
+    "type": "numeric",
+    "question": "A line passes through the points (1, 3) and (5, 15). What is its y-intercept?",
+    "choices": null,
+    "answer": "0",
+    "accepted_answers": [
+      "0",
+      "(0, 0)",
+      "the origin",
+      "0,0"
+    ],
+    "explanation": "Slope = (15 − 3)/(5 − 1) = 3, and 3 = 3(1) + b forces b = 0 — the line is y = 3x. Adults forget the intercept can legitimately be 0 and distrust the clean answer.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-013",
+    "subject": "math",
+    "topic": "geometry_transformations",
+    "grade_tier": 8,
+    "standard_ref": "8.G.A.3",
+    "type": "short_answer",
+    "question": "The point (5, -3) is reflected over the line y = x. What are the coordinates of its image?",
+    "choices": null,
+    "answer": "(-3, 5)",
+    "accepted_answers": [
+      "(-3, 5)",
+      "(-3,5)"
+    ],
+    "explanation": "Reflecting over y = x swaps the coordinates: (5, -3) → (-3, 5). Adults forget the swap rule and reach for rotation rules instead.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-014",
+    "subject": "math",
+    "topic": "geometry_transformations",
+    "grade_tier": 8,
+    "standard_ref": "8.G.A.3",
+    "type": "multiple_choice",
+    "question": "A point is reflected over the x-axis, and then the image is reflected over the y-axis. Which single transformation has the same overall effect?",
+    "choices": [
+      "A 180° rotation about the origin",
+      "A 90° rotation about the origin",
+      "A reflection over the line y = x",
+      "A translation down 1 and left 1"
+    ],
+    "answer": "A 180° rotation about the origin",
+    "accepted_answers": [
+      "A 180° rotation about the origin",
+      "180 degree rotation about the origin"
+    ],
+    "explanation": "The two reflections flip both signs: (x, y) → (−x, −y), which is exactly a half-turn about the origin. Adults forget that two reflections across perpendicular mirror lines compose into a rotation.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-015",
+    "subject": "math",
+    "topic": "pythagorean",
+    "grade_tier": 8,
+    "standard_ref": "8.G.B.7",
+    "type": "numeric",
+    "question": "A 25-foot ladder leans against a wall and touches it exactly 24 feet up. How far is the base of the ladder from the wall, in feet?",
+    "choices": null,
+    "answer": "7",
+    "accepted_answers": [
+      "7",
+      "7 feet",
+      "7 ft"
+    ],
+    "explanation": "The ladder is the hypotenuse: 25² − 24² = 625 − 576 = 49, so the base is 7 feet (the 7-24-25 triple). Adults forget the ladder is the longest side and subtract in the wrong direction.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "math-016",
+    "subject": "math",
+    "topic": "pythagorean",
+    "grade_tier": 8,
+    "standard_ref": "8.G.B.7",
+    "type": "numeric",
+    "question": "A square has a diagonal of length 10. What is the area of the square?",
+    "choices": null,
+    "answer": "50",
+    "accepted_answers": [
+      "50",
+      "50 square units",
+      "50 sq units"
+    ],
+    "explanation": "The diagonal cuts the square into two triangles: d² = 2·area, so area = 10²/2 = 50 — you never need the side length. Adults forget the area is half the diagonal squared.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-017",
+    "subject": "math",
+    "topic": "volume",
+    "grade_tier": 7,
+    "standard_ref": "7.G.A.3",
+    "type": "numeric",
+    "question": "A 4 × 4 × 4 wooden cube is painted on the outside, then cut into 64 unit cubes. How many unit cubes have paint on exactly two faces?",
+    "choices": null,
+    "answer": "24",
+    "accepted_answers": [
+      "24"
+    ],
+    "explanation": "Two-face cubes live in the middle of edges: 12 edges × (4 − 2) = 24 (corners have 3 faces, face centers 1, the core 0). Adults forget corners must be excluded from the edge count.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-018",
+    "subject": "math",
+    "topic": "volume",
+    "grade_tier": 8,
+    "standard_ref": "8.G.C.9",
+    "type": "numeric",
+    "question": "A metal cylinder with radius 3 cm and height 8 cm is melted down and recast into solid spheres of radius 1 cm, with no metal wasted. How many spheres are made?",
+    "choices": null,
+    "answer": "54",
+    "accepted_answers": [
+      "54"
+    ],
+    "explanation": "Cylinder volume = π·3²·8 = 72π; sphere volume = (4/3)π·1³ = 4π/3; 72π ÷ (4π/3) = 54. Adults forget the ratio kills the π, leaving clean arithmetic.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "math-019",
+    "subject": "math",
+    "topic": "statistics",
+    "grade_tier": 6,
+    "standard_ref": "6.SP.B.5c",
+    "type": "numeric",
+    "question": "The mean of five numbers is 12. Four of them are 8, 10, 14, and 20. What is the fifth number?",
+    "choices": null,
+    "answer": "8",
+    "accepted_answers": [
+      "8"
+    ],
+    "explanation": "The mean is a total in disguise: 5 × 12 = 60, and 60 − (8 + 10 + 14 + 20) = 8. Adults forget to convert the mean to a sum first.",
+    "difficulty_for_adults": 2
+  },
+  {
+    "id": "math-020",
+    "subject": "math",
+    "topic": "statistics",
+    "grade_tier": 6,
+    "standard_ref": "6.SP.B.5c",
+    "type": "numeric",
+    "question": "A data set has mean 20. If every value in the set is doubled and then 5 is added, what is the new mean?",
+    "choices": null,
+    "answer": "45",
+    "accepted_answers": [
+      "45"
+    ],
+    "explanation": "The mean transforms exactly the way the values do: 2 × 20 + 5 = 45, no matter how many values there are. Adults forget the mean follows any linear transformation of the data.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-001",
+    "subject": "science",
+    "topic": "thermodynamics",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS3-4",
+    "type": "multiple_choice",
+    "question": "You leave the refrigerator door standing open in a small, closed kitchen for several hours. What happens to the room's average temperature?",
+    "choices": [
+      "It slowly warms up",
+      "It slowly cools down",
+      "It stays exactly the same",
+      "It cools at first, then warms back up"
+    ],
+    "answer": "It slowly warms up",
+    "accepted_answers": [
+      "It slowly warms up",
+      "warms up",
+      "it gets warmer"
+    ],
+    "explanation": "A fridge is a heat pump: it moves heat from its box into the room AND dumps all the electricity it consumes into the room as extra heat. Net effect: the room gains energy and warms. Adults forget the heat has to go somewhere — the second law has no 'free cooling.'",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-002",
+    "subject": "science",
+    "topic": "modern_physics",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS3-1",
+    "type": "multiple_choice",
+    "question": "Protons racing around the Large Hadron Collider's 27 km ring move at 99.9999991% of the speed of light. Roughly how many times per second does each proton lap the ring?",
+    "choices": [
+      "About 11 laps per second",
+      "About 110 laps per second",
+      "About 11,000 laps per second",
+      "About 1.1 million laps per second"
+    ],
+    "answer": "About 11,000 laps per second",
+    "accepted_answers": [
+      "About 11,000 laps per second",
+      "11000",
+      "about 11000"
+    ],
+    "explanation": "At ~300,000 km/s, one 27 km lap takes about 90 microseconds, so a proton completes roughly 11,000 laps every second. Adults forget how absurdly fast light-speed motion is — even a 'slow' 27 km loop is a lap in a blink.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-003",
+    "subject": "science",
+    "topic": "modern_physics",
+    "grade_tier": 7,
+    "standard_ref": "MS-PS1-4",
+    "type": "multiple_choice",
+    "question": "The LHC's superconducting magnets must run extremely cold to work. Roughly how cold are they?",
+    "choices": [
+      "About 1.9 K (-271 °C) — colder than outer space",
+      "About 19 K (-254 °C)",
+      "About 190 K (-83 °C)",
+      "About room temperature, 293 K"
+    ],
+    "answer": "About 1.9 K (-271 °C) — colder than outer space",
+    "accepted_answers": [
+      "About 1.9 K (-271 °C) — colder than outer space",
+      "1.9 K",
+      "colder than outer space"
+    ],
+    "explanation": "The magnets sit at about 1.9 kelvin, below the 2.7 K glow of deep space, so superconducting cables have zero electrical resistance. Adults forget 'colder than outer space' is a literal engineering spec, not a slogan.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-004",
+    "subject": "science",
+    "topic": "electricity",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS3-2",
+    "type": "multiple_choice",
+    "question": "How does the temperature inside a lightning bolt's channel compare with the surface of the Sun (about 5,800 K)?",
+    "choices": [
+      "About the same temperature",
+      "About 5 times hotter — roughly 30,000 K",
+      "About 50 times hotter",
+      "About 500 times hotter"
+    ],
+    "answer": "About 5 times hotter — roughly 30,000 K",
+    "accepted_answers": [
+      "About 5 times hotter — roughly 30,000 K",
+      "about 5 times hotter"
+    ],
+    "explanation": "A lightning channel flashes to about 30,000 K — roughly five times the Sun's 5,800 K surface. Adults forget the Sun's surface is 'cool' next to a bolt; the Sun's core is the truly hot part.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-005",
+    "subject": "science",
+    "topic": "electricity",
+    "grade_tier": 7,
+    "standard_ref": "MS-PS2-3",
+    "type": "multiple_choice",
+    "question": "You shuffle across carpet in dry winter air and get a visible spark from a doorknob. Roughly what voltage is that spark?",
+    "choices": [
+      "About 100 volts",
+      "About 500 volts",
+      "Several thousand to tens of thousands of volts",
+      "Several million volts"
+    ],
+    "answer": "Several thousand to tens of thousands of volts",
+    "accepted_answers": [
+      "Several thousand to tens of thousands of volts",
+      "thousands of volts",
+      "about 10000 volts"
+    ],
+    "explanation": "You can feel a spark from roughly 2,000-3,000 V, and carpet shocks often hit 5,000-25,000 V — yet they're harmless because the current is microamps for a microsecond. Adults forget high voltage with tiny current/energy is what matters.",
+    "difficulty_for_adults": 5
+  },
+  {
+    "id": "sci-006",
+    "subject": "science",
+    "topic": "optics_light",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS4-2",
+    "type": "multiple_choice",
+    "question": "A mirror seems to swap your left and right sides, but not your head and feet. Why?",
+    "choices": [
+      "It actually reverses front-to-back, and your brain reads that flip as left-right",
+      "It genuinely swaps left and right but not up and down",
+      "Mirror photons travel backward in time, reversing your image",
+      "It swaps up and down too — people just never notice"
+    ],
+    "answer": "It actually reverses front-to-back, and your brain reads that flip as left-right",
+    "accepted_answers": [
+      "It actually reverses front-to-back, and your brain reads that flip as left-right",
+      "reverses front to back"
+    ],
+    "explanation": "A mirror flips the one direction pointing into it — front-back — the way 'NU' would print behind glass. Adults forget left-right is a label we invent; the physics only knows 'toward the mirror' and 'away.'",
+    "difficulty_for_adults": 5
+  },
+  {
+    "id": "sci-007",
+    "subject": "science",
+    "topic": "optics_light",
+    "grade_tier": 6,
+    "standard_ref": "MS-PS4-2",
+    "type": "multiple_choice",
+    "question": "Why is the daytime sky blue?",
+    "choices": [
+      "Air molecules scatter short (blue) wavelengths of sunlight in all directions",
+      "The oceans reflect blue light upward into the sky",
+      "Oxygen gas is naturally blue-tinted",
+      "The Sun emits mostly blue light"
+    ],
+    "answer": "Air molecules scatter short (blue) wavelengths of sunlight in all directions",
+    "accepted_answers": [
+      "Air molecules scatter short (blue) wavelengths of sunlight in all directions",
+      "rayleigh scattering",
+      "shorter wavelengths scatter more"
+    ],
+    "explanation": "Tiny air molecules scatter short blue wavelengths about 10 times more strongly than red (Rayleigh scattering), so scattered blue light fills the sky. Adults forget the color comes from the air itself, not reflections.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "sci-008",
+    "subject": "science",
+    "topic": "optics_light",
+    "grade_tier": 6,
+    "standard_ref": "MS-ESS1-3",
+    "type": "numeric",
+    "question": "Sunlight travels 150 million km to Earth at 300,000 km/s. Roughly how many minutes does it take to arrive?",
+    "choices": null,
+    "answer": "8",
+    "accepted_answers": [
+      "8",
+      "8 minutes",
+      "about 8 minutes",
+      "8.3",
+      "8.3 minutes",
+      "eight minutes"
+    ],
+    "explanation": "150,000,000 km ÷ 300,000 km/s ≈ 500 s ≈ 8.3 minutes — you always see the Sun as it was eight minutes ago. Adults forget even light, the fastest thing there is, needs time on solar-system scales.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "sci-009",
+    "subject": "science",
+    "topic": "astro_earth",
+    "grade_tier": 7,
+    "standard_ref": "MS-ESS1-3",
+    "type": "multiple_choice",
+    "question": "Which planet has the hottest surface in the solar system?",
+    "choices": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": "Venus",
+    "accepted_answers": [
+      "Venus",
+      "venus"
+    ],
+    "explanation": "Venus's thick CO₂ blanket traps heat to about 465 °C, beating Mercury even though Venus is nearly twice as far from the Sun. Adults forget 'closest to the Sun' and 'hottest' are different claims — atmosphere wins.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "sci-010",
+    "subject": "science",
+    "topic": "classical_mechanics",
+    "grade_tier": 7,
+    "standard_ref": "MS-PS1-4",
+    "type": "multiple_choice",
+    "question": "Ice cubes float in a glass filled exactly to the brim with water. After the ice melts completely, the water level:",
+    "choices": [
+      "Stays exactly the same",
+      "Rises and overflows",
+      "Falls",
+      "Depends on how quickly the ice melts"
+    ],
+    "answer": "Stays exactly the same",
+    "accepted_answers": [
+      "Stays exactly the same",
+      "stays the same",
+      "no change"
+    ],
+    "explanation": "A floating cube displaces exactly its own weight in water, and melting just converts it into exactly that amount of water — the level can't move. Adults forget Archimedes guarantees the bookkeeping balances perfectly.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-011",
+    "subject": "science",
+    "topic": "classical_mechanics",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS2-2",
+    "type": "multiple_choice",
+    "question": "You sit in a rowboat floating in a small swimming pool, holding a heavy iron anchor. You drop the anchor overboard and it sinks. What happens to the pool's water level?",
+    "choices": [
+      "It falls",
+      "It rises",
+      "It stays the same",
+      "It rises at first, then falls"
+    ],
+    "answer": "It falls",
+    "accepted_answers": [
+      "It falls",
+      "falls",
+      "water level falls"
+    ],
+    "explanation": "In the boat, the anchor displaces its WEIGHT in water; on the pool floor it displaces only its VOLUME — much less, since iron is ~8x denser than water. Adults forget displaced weight and displaced volume are different things.",
+    "difficulty_for_adults": 5
+  },
+  {
+    "id": "sci-012",
+    "subject": "science",
+    "topic": "classical_mechanics",
+    "grade_tier": 7,
+    "standard_ref": "MS-PS2-4",
+    "type": "multiple_choice",
+    "question": "On which part of Earth would a 100 kg person register the highest weight on a scale?",
+    "choices": [
+      "At the poles",
+      "At the equator",
+      "The same everywhere",
+      "Only on high mountaintops"
+    ],
+    "answer": "At the poles",
+    "accepted_answers": [
+      "At the poles",
+      "poles",
+      "the poles"
+    ],
+    "explanation": "Earth's spin flings you outward at the equator (~0.35% lighter) and the equatorial bulge puts you farther from the center (another ~0.2%), so poles weigh you ~0.5% more. Adults forget a scale reads gravity minus the Earth's spin effect.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-013",
+    "subject": "science",
+    "topic": "thermodynamics",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS1-4",
+    "type": "multiple_choice",
+    "question": "On the summit of Mount Everest, where air pressure is about a third of sea level, water boils at roughly:",
+    "choices": [
+      "About 100 °C",
+      "About 90 °C",
+      "About 70 °C",
+      "About 50 °C"
+    ],
+    "answer": "About 70 °C",
+    "accepted_answers": [
+      "About 70 °C",
+      "70 c",
+      "about 70"
+    ],
+    "explanation": "Water boils when vapor pressure beats air pressure, so thin air drops the boiling point to ~70 °C on Everest. Adults forget boiling temperature is set by pressure, not by a fixed 100 °C.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-014",
+    "subject": "science",
+    "topic": "thermodynamics",
+    "grade_tier": 6,
+    "standard_ref": "MS-PS1-4",
+    "type": "numeric",
+    "question": "Room temperature is about 27 °C. What is that temperature in kelvin? (Round to the nearest whole kelvin.)",
+    "choices": null,
+    "answer": "300",
+    "accepted_answers": [
+      "300",
+      "300 K",
+      "300K",
+      "300 kelvin",
+      "300.15"
+    ],
+    "explanation": "Add 273: 27 + 273 = 300 K. Adults forget kelvin is just Celsius shifted by 273 — no degree symbol, and 300 K sounds 'hotter' than 27 °C only because the scales differ.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "sci-015",
+    "subject": "science",
+    "topic": "chemistry",
+    "grade_tier": 6,
+    "standard_ref": "MS-PS1-4",
+    "type": "multiple_choice",
+    "question": "Unlike almost every other liquid, water EXPANDS when it freezes. Which consequence does this have?",
+    "choices": [
+      "Ice floats and insulates lakes from the top down, so fish survive the winter",
+      "Frozen water sinks and warms the ocean depths",
+      "Ice is heavier than liquid water, strengthening dams",
+      "Frozen lakes evaporate faster than open water"
+    ],
+    "answer": "Ice floats and insulates lakes from the top down, so fish survive the winter",
+    "accepted_answers": [
+      "Ice floats and insulates lakes from the top down, so fish survive the winter",
+      "ice floats"
+    ],
+    "explanation": "Expanding makes ice about 8% less dense than water, so ponds freeze from the surface down and the layer of ice insulates the liquid below. Adults forget that one odd density quirk is why aquatic life survives winters at all.",
+    "difficulty_for_adults": 3
+  },
+  {
+    "id": "sci-016",
+    "subject": "science",
+    "topic": "chemistry",
+    "grade_tier": 7,
+    "standard_ref": "MS-PS1-2",
+    "type": "numeric",
+    "question": "Solution A has pH 3 and solution B has pH 6. How many times more hydrogen ions (H⁺) does solution A contain than solution B?",
+    "choices": null,
+    "answer": "1000",
+    "accepted_answers": [
+      "1000",
+      "1,000",
+      "10^3",
+      "1000 times",
+      "1000x"
+    ],
+    "explanation": "Each one-step pH drop is a tenfold jump in H⁺: three steps from 6 to 3 means 10³ = 1000×. Adults forget the pH scale is logarithmic and answer 2 or 3.",
+    "difficulty_for_adults": 5
+  },
+  {
+    "id": "sci-017",
+    "subject": "science",
+    "topic": "genetics",
+    "grade_tier": 8,
+    "standard_ref": "MS-LS3-2",
+    "type": "multiple_choice",
+    "question": "A child has type O blood (genotype OO). The mother has type A blood. Which phenotype is IMPOSSIBLE for the biological father?",
+    "choices": [
+      "Type AB",
+      "Type A",
+      "Type B",
+      "Type O"
+    ],
+    "answer": "Type AB",
+    "accepted_answers": [
+      "Type AB",
+      "type AB",
+      "AB"
+    ],
+    "explanation": "The OO child must have received an O allele from each parent, so the father must carry O — true for A (AO), B (BO), and O (OO), but an AB father has no O allele to give. Adults forget codominant AB can't hide a recessive O.",
+    "difficulty_for_adults": 5
+  },
+  {
+    "id": "sci-018",
+    "subject": "science",
+    "topic": "genetics",
+    "grade_tier": 7,
+    "standard_ref": "MS-LS1-2",
+    "type": "numeric",
+    "question": "If you unspooled all the DNA from a single human cell and stretched it end to end, roughly how long would it be, in meters?",
+    "choices": null,
+    "answer": "2",
+    "accepted_answers": [
+      "2",
+      "2 m",
+      "2 meters",
+      "~2 m",
+      "about 2 m",
+      "two meters"
+    ],
+    "explanation": "About 6.4 billion base pairs at 0.34 nm each ≈ 2 meters of DNA, folded into a nucleus ~6 micrometers wide — a packing ratio of about 10,000:1. Adults forget 'microscopic' describes the width, not the total length.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-019",
+    "subject": "science",
+    "topic": "microbiology",
+    "grade_tier": 8,
+    "standard_ref": "MS-LS1-1",
+    "type": "multiple_choice",
+    "question": "Roughly how many bacterial cells live in and on a typical healthy human body?",
+    "choices": [
+      "About 38 million",
+      "About 38 billion",
+      "About 38 trillion",
+      "About 38 quadrillion"
+    ],
+    "answer": "About 38 trillion",
+    "accepted_answers": [
+      "About 38 trillion",
+      "38 trillion",
+      "about 38e12"
+    ],
+    "explanation": "Modern counts give ~38 trillion bacterial cells — roughly the same order as your ~30 trillion human cells, not the old '10 bacteria per cell' myth. Adults forget microbes outnumber our cells only barely, but outweigh them by just ~0.2 kg.",
+    "difficulty_for_adults": 4
+  },
+  {
+    "id": "sci-020",
+    "subject": "science",
+    "topic": "microbiology",
+    "grade_tier": 8,
+    "standard_ref": "MS-PS1-2",
+    "type": "multiple_choice",
+    "question": "Archaeologists have found pots of honey in ancient Egyptian tombs, thousands of years old and still edible. Why does honey practically never spoil?",
+    "choices": [
+      "Its very low water content and acidity make it too hostile for microbes to live",
+      "Its sugar molecules poison bacteria on contact, like a natural antibiotic",
+      "Bees add a preservative chemical that exists nowhere else in nature",
+      "Honey contains live enzymes that hunt down and eat bacteria"
+    ],
+    "answer": "Its very low water content and acidity make it too hostile for microbes to live",
+    "accepted_answers": [
+      "Its very low water content and acidity make it too hostile for microbes to live",
+      "low water activity"
+    ],
+    "explanation": "Honey's sugar binds nearly all its water (water activity ~0.5-0.6), and its acidity adds another barrier — microbes simply dry out. Adults forget 'food goes bad' usually means 'microbes found water,' and honey hides the water.",
+    "difficulty_for_adults": 3
+  }
+]
